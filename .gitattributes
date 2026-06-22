@@ -1,0 +1,12 @@
+# Unity's serialized asset files use trailing spaces for empty values.
+*.unity -whitespace
+*.meta -whitespace
+*.mat -whitespace
+*.asset -whitespace
+*.mixer -whitespace
+*.shader -whitespace
+
+Assets/360test/garden.png filter=lfs diff=lfs merge=lfs -text
+"Assets/360test/garden blur.png" filter=lfs diff=lfs merge=lfs -text
+"Assets/TextMesh Pro/Fonts/GenSenRounded-R SDF.asset" filter=lfs diff=lfs merge=lfs -text
+"Assets/TextMesh Pro/Fonts/GenSenRounded-R.ttc" filter=lfs diff=lfs merge=lfs -text
